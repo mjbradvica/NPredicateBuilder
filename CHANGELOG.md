@@ -1,5 +1,10 @@
 # Changelog
 
+## 1-1-2027
+
+- dotnet dependencies updates
+- small confguration updates
+
 ## 7-14-2026
 
 - dotnet dependencies updated

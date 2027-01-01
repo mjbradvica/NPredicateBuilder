@@ -3,10 +3,10 @@
   <PropertyGroup>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <Title>NPredicateBuilder.EF</Title>
-    <Authors>Michael Bradvica</Authors>
+    <Authors>Simplex Software Developers</Authors>
     <Company>Simplex Software LLC</Company>
     <Description>NPredicateBuilder extensions for Entity Framework for LINQ to Entities.</Description>
-    <Copyright>Copyright (c) Simplex Software LLC 2026. All rights reserved.</Copyright>
+    <Copyright>Copyright (c) Simplex Software LLC 2027. All rights reserved.</Copyright>
     <PackageProjectUrl>https://github.com/mjbradvica/NPredicateBuilder</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/mjbradvica/NPredicateBuilder</RepositoryUrl>
@@ -33,11 +33,11 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' != 'net10.0'">
-    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="9.0.11" />
+    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="11.0.2" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="10.0.11" />
+    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="10.1.2" />
   </ItemGroup>
 
   <ItemGroup>
