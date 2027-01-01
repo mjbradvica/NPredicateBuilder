@@ -3,10 +3,10 @@
   <PropertyGroup>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <Title>NPredicateBuilder</Title>
-    <Authors>Michael Bradvica</Authors>
+    <Authors>Simplex Software Developers</Authors>
     <Company>Simplex Software LLC</Company>
     <Description>NPredicateBuilder core library and extensions for LINQ to Objects.</Description>
-    <Copyright>Copyright (c) Simplex Software LLC 2026. All rights reserved.</Copyright>
+    <Copyright>Copyright (c) Simplex Software LLC 2027. All rights reserved.</Copyright>
     <PackageProjectUrl>https://github.com/mjbradvica/NPredicateBuilder</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/mjbradvica/NPredicateBuilder</RepositoryUrl>
